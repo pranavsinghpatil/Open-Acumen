@@ -49,3 +49,8 @@
    size 4 → 2 comparisons (exactly the 2 near-copies)
    size 16 → 0 comparisons (missed both)
    Tuning LSH = choosing which mistake you can afford.
+
+11. Ran MinHash near-duplicate search on 50,000 FineWeb pages.
+   Pairs ≥ 0.5 similar: 71. ≥ 0.7: zero.
+   And the "near-copies"? Not copied articles. Website templates: paywall stubs, review pop-ups,
+   product pages sharing boilerplate. Read your data before you train on it.
