@@ -39,3 +39,12 @@ MinHash. Near-duplicates (same article, different date/footer) are invisible to 
 "Exact hashing is the baseline. On FineWeb it found nothing in 10k docs because of the
 dataset's own per-dump dedup, so any benefit must come from near-duplicate detection or
 cross-dump duplicates. That's what MinHash has to prove."
+
+## Update: sampling across dumps → 100,000 docs, 99,998 unique (2 exact copies)
+The first 10k docs all came from the start of the dataset (one crawl month), which was already
+cleaned. Shuffling (seed 42) picks pages from across many months. Result: 2 exact copies in 100k.
+
+So the guess "more than 0" was right, but the number is tiny (0.002%). Why: sample-10BT is a small
+random handful of the full FineWeb, so the chance of grabbing *both* copies of a repeated page is
+low. **Takeaway:** exact dedup removes almost nothing here. If dedup matters on this data, it has
+to come from *near*-copies, which is exactly what MinHash is for.

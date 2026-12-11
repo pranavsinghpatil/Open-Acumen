@@ -28,3 +28,24 @@
 6. Before writing a single model, I set up: locked dependencies, linting, strict type checks,
    tests and CI.
    Not for show. A research result is only as trustworthy as the code that produced it.
+
+7. MinHash in one sentence:
+   Shuffle all the 5-word phrases from two documents. The chance both documents' *first* phrase
+   is the same = their Jaccard similarity.
+   Repeat 128 times and every document becomes a 128-number fingerprint.
+
+8. Why near-duplicate detection needs tricks:
+   1,000 docs → 500k pair comparisons.
+   1,000,000 docs → 500 billion.
+   MinHash shrinks each doc to 128 numbers; LSH skips almost all pairs.
+
+9. LSH explained with cheating detection:
+   Cut each 128-answer exam into 32 blocks of 4. Flag two students only if one block matches exactly.
+   Copiers (80% same) almost always get flagged. Strangers (20% same) almost never.
+   That's how near-duplicate search skips billions of comparisons.
+
+10. Ran LSH on 6 sentences with 3 chunk sizes:
+   size 1 → 4 comparisons (2 wasted)
+   size 4 → 2 comparisons (exactly the 2 near-copies)
+   size 16 → 0 comparisons (missed both)
+   Tuning LSH = choosing which mistake you can afford.
