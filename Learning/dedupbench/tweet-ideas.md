@@ -54,3 +54,16 @@
    Pairs ≥ 0.5 similar: 71. ≥ 0.7: zero.
    And the "near-copies"? Not copied articles. Website templates: paywall stubs, review pop-ups,
    product pages sharing boilerplate. Read your data before you train on it.
+
+12. Trained 9 small GPTs (6.9M params) on FineWeb: raw vs exact-dedup vs MinHash-dedup, 3 seeds each.
+   Perplexity: 104.9 · 104.9 · 105.6. Seed noise: ±1.8.
+   Dedup made no measurable difference, because FineWeb is already clean: 0 exact copies in 58k pages.
+   A null result is still a result.
+
+13. My data pipeline kept dying at 30,000 of 60,000 pages. No Python error, just "Killed", exit 137.
+   137 = the OS killed it for using too much memory.
+   Fix: read Parquet one row group at a time, text column only. Peak memory: 1.0 GB.
+
+14. Two of my models got *exactly* the same score, to every decimal.
+   Not a bug: exact dedup removed 0 pages, so the two training sets were identical.
+   Same data + same seed = same model. That's what reproducible looks like.
