@@ -28,6 +28,7 @@ clean. That is a real, honest result.
 | 11 | [11-video-outline.md](11-video-outline.md) | A scene-by-scene plan for the demo video |
 | 12 | [12-lessons-the-hard-parts.md](12-lessons-the-hard-parts.md) | Perplexity, batches/steps/epochs, the training loop, `data.py` and the model's flow, step by step with runnable examples |
 | 13 | [13-from-smoke-to-perplexity.md](13-from-smoke-to-perplexity.md) | Follow the local smoke run from each TOML setting through tokens, tensor shapes, training, and results |
+| 14 | [14-m3-line-by-line.md](14-m3-line-by-line.md) | Step through the actual Python lines, inspect variables at each handoff, and expand the compact loops |
 
 Each file ends with **check questions**. If you can answer them out loud, you can explain
 that part on camera.
