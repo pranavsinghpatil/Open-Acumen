@@ -25,6 +25,7 @@ clean. That is a real, honest result.
 | 9 | [09-results.md](09-results.md) | Reading the results table, and what it means |
 | 10 | [10-problems-we-hit.md](10-problems-we-hit.md) | The crashes, why they happened, how we fixed them |
 | 11 | [11-video-outline.md](11-video-outline.md) | A scene-by-scene plan for the demo video |
+| 12 | [12-lessons-the-hard-parts.md](12-lessons-the-hard-parts.md) | Perplexity, batches/steps/epochs, the training loop, `data.py` and the model's flow, step by step with runnable examples |
 
 Each file ends with **check questions**. If you can answer them out loud, you can explain
 that part on camera.
