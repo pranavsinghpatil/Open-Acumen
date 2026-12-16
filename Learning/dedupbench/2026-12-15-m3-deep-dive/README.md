@@ -14,6 +14,7 @@ clean. That is a real, honest result.
 
 | # | File | What you'll understand |
 |---|---|---|
+| ⭐ 0 | [00-the-journey.md](00-the-journey.md) | **Start here.** One continuous trip through M3 in the order the code runs: every file, function and important line, assuming no prior knowledge |
 | 1 | [01-big-picture.md](01-big-picture.md) | The whole flow from start to end, and the vocabulary |
 | 2 | [02-notebook-line-by-line.md](02-notebook-line-by-line.md) | Every line and keyword of the Colab notebook, and its output |
 | 3 | [03-data-sampling.md](03-data-sampling.md) | `data.py`: picking 60,000 pages from FineWeb without crashing |
